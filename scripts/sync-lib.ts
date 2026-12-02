@@ -9,7 +9,7 @@ export const EXCLUDED_PLUGINS = ['pocketcashier', 'README']
 /** Named on no public page (unreleased, internal or technician-only): sentences that mention them are dropped. */
 export const UNMENTIONED = ['Pocket Cashier', 'Shop Builder', 'Tailscale', 'Setup → Update']
 /** In-app addresses like (`/admin/x/repairs`): the page's name is enough for an owner. */
-const APP_PATH = / \(`\/[^`]*`\)/g
+const APP_PATH = / \(`\/[^`]*`\)|, `\/[^`]*`(?=\))/g
 
 const LINK = /(!?)\[([^\]]*)\]\(([^)\s]+)\)/g
 

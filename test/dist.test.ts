@@ -54,7 +54,7 @@ describe('links and content pages', () => {
     for (const g of ['till', 'stock', 'purchasing', 'money', 'reports', 'people', 'printing', 'appearance', 'shelf'])
       expect(paths.has(`/guides/${g}/`), g).toBe(true)
     const plugins = [...paths].filter((p) => /^\/plugins\/[^/]+\/$/.test(p))
-    expect(plugins.length).toBe(12)
+    expect(plugins.length).toBe(13)
     expect(paths.has('/guides/')).toBe(true)
     expect(paths.has('/plugins/')).toBe(true)
   })
