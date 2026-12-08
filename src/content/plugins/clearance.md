@@ -1,7 +1,7 @@
 ---
 title: "Clearance"
 summary: "Mark down slow and expiring stock before it becomes a loss."
-description: "Mark down slow and expiring stock before it becomes a loss."
+description: "Mark down slow and expiring stock before it becomes a loss. With SMS set up, new clearance deals go out in the weekly Deals this week text to customers who…"
 ---
 
 Mark down slow and expiring stock before it becomes a loss.
@@ -14,3 +14,5 @@ Mark down slow and expiring stock before it becomes a loss.
 - **Snooze** an item and it comes back after a while. **Rules** set what counts as slow. **Dead stock** can be retired in one go; anything that sold or was restocked since the list loaded is left on sale, and the message says how many were skipped.
 
 The admin page is under **Apps → Clearance**.
+
+With [SMS](/guides/sms/) set up, new clearance deals go out in the weekly **Deals this week** text to customers who said yes to updates.

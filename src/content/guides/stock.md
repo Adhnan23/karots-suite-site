@@ -100,6 +100,10 @@ optional; a product that isn't one stays as it was (medicines, say, stay separat
   one**.
 - **Products sheet**: each variant is a row with its **family** and **options** (*Model: S22 | Colour:
   Black*); importing such rows into a shop makes the family again.
+- **Families of services**: a dish or service in sizes — *Kottu Small / Full*, *Tea Cup / Mug* — is a family
+  too: **New family** on **Services & recipes**. Each size is a service with its own price and **its own
+  recipe** (open it from the list), so selling a Full draws a Full's ingredients. A family is all services or
+  all goods: a stocked product can't join a family of services, and the other way round.
 
 ![A family's levels and variants](../../assets/shots/stock/family.jpg)
 ![Which model? at the till](../../assets/shots/till/variant-pick.jpg)

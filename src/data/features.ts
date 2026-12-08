@@ -81,6 +81,18 @@ export const FEATURES: Feature[] = [
     more: [{ shot: 'people/users.jpg', alt: 'Staff logins and what each may do' }, { shot: 'people/activity.jpg', alt: 'Activity: who did what, and when' }],
   },
   {
+    area: 'sms', short: 'SMS', title: 'Text your customers', guide: 'sms',
+    summary: 'Overdue reminders that go by themselves, messages typed by hand and replies, sent free from an Android phone in the shop.',
+    shot: 'sms/log.jpg', alt: 'The SMS log: reminders and messages sent, delivered and replied to',
+    points: [
+      'Customers who owe get a reminder by themselves when a bill is overdue.',
+      'Remind now from a customer’s page or the dues list, or type any message.',
+      'Replies come back to the Suite; a customer texts STOP to stop updates.',
+      'Send free from an Android phone with a SIM, or through a paid SMS service.',
+    ],
+    more: [{ shot: 'sms/customer.jpg', alt: 'A customer’s SMS card and Remind now' }, { shot: 'sms/setup.jpg', alt: 'Setting up the shop’s SMS phone' }],
+  },
+  {
     area: 'printing', short: 'receipts and labels', title: 'Receipts and labels', guide: 'printing',
     summary: 'Receipts printed as pictures in your shop’s style, with your shop’s name in Sinhala or Tamil, and price labels.',
     shot: 'printing/receipt-styles.jpg', alt: 'The receipt styles side by side',

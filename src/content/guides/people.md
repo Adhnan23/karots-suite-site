@@ -26,7 +26,19 @@ running balance:
 - **Disable** a customer and their balance stays: they can still pay or get an advance back. A
   sale put on a disabled customer's account still goes through and is marked **Needs review**.
 - Pressing Collect twice, or again after a lost connection, takes the payment once.
+- **Move debt** (a customer's page → More): when someone agrees to pay part of a customer's
+  debt ("my brother will pay"), move that amount to their account. Pick who takes it, the amount
+  (at most what is owed) and a note. Both statements show it, each gets a text (see [SMS](/guides/sms/)),
+  and **Undo** on either line puts it back — as long as the one who took it still owes it.
+
+  ![Move debt](../../assets/shots/people/move-debt.jpg)
+- **Merge into…** (More): a customer made twice. Pick the one to keep; everything of the other
+  — bills, payments, cheques, messages, and plugins' records such as a patient's prescriptions or
+  repair jobs — moves over, the balances add up, and the duplicate is gone (its page says where
+  it went). A merge can't be undone.
 - Import or export customers with **Sheets**.
+- **SMS**: overdue customers can be reminded by text, by themselves or with **Remind now**; each
+  customer's page has their SMS switches. See [SMS](/guides/sms/).
 - **How long they've owed.** A payment pays off the oldest bill first (a return comes off its
   own bill), so the customer's page shows the **oldest unpaid** bill and how many days old it is.
   A customer who has paid their old bills is never counted by them.

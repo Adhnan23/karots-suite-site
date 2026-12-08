@@ -3,7 +3,7 @@
 export type Kind = 'guide' | 'plugin'
 
 /** Owner-facing guides the site carries (docs/guide/<slug>.md). Technician / developer pages stay out. */
-export const GUIDES = ['till', 'stock', 'purchasing', 'money', 'reports', 'people', 'printing', 'appearance', 'shelf']
+export const GUIDES = ['till', 'stock', 'purchasing', 'money', 'reports', 'people', 'printing', 'appearance', 'shelf', 'sms']
 /** Plugin pages that stay off the site until the user says (docs/guide/plugins/<slug>.md). */
 export const EXCLUDED_PLUGINS = ['pocketcashier', 'README']
 /** Named on no public page (unreleased, internal or technician-only): sentences that mention them are dropped. */

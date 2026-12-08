@@ -15,7 +15,9 @@ can unlock it.
 - **Left:** a search bar (it takes a scanner too), the group chips (Frequently sold, your cashier
   menu groups, plugin menus) and product cards with price and stock.
 - **Middle:** the current sale. Change a quantity with − / +, set a pack or loose price, add a
-  line discount, or tap a line for its info.
+  line discount, or tap a line's **ⓘ** for the item's details (price, stock, barcode…; **Add one more**
+  adds another), without searching for it again.
+- **Sell by amount:** when a customer asks for "Rs 100 of rice", type **=100** in the line's quantity (or tap its **Rs =** button and type 100), then Enter. Something sold by weight comes to exactly Rs 100: the till works out the weight (to the gram, rounded up) and takes the few cents off, and the line says "Rs 100.00 worth". Something sold whole gets as many as Rs 100 buys (4 eggs at Rs 24 = Rs 96) and the till tells you what's left (Rs 4). Changing the quantity or discount by hand afterwards makes it a normal line again.
 - **Right:** Retail or Wholesale, the customer (walk-in or a credit customer), the tenders
   (cash, card, online and the rest), quick cash buttons, the bill discount and **Complete sale**.
 
@@ -50,9 +52,11 @@ The whole Sell page works without a mouse: a scanner and the keyboard are enough
 | **F9** | Bill discount; **Enter** goes back to search |
 | **/** (in a discount) | Switch between an amount (Rs) and a percentage, for a line or the bill |
 | **F10** | Go to the amount; **F10 again** switches to the next payment method; **Enter** adds it, or completes the sale when the box is empty |
+| **F11** | Quick item: sell something not in the catalogue (named from what's in the search) |
 | **F12** | New sale (asks first if the cart has items) |
 | **Ctrl K** | Every other button on the page and every tab: type a few letters, **↑ ↓**, **Enter** (Deposit, Withdraw, Quick item, Wholesale prices, a product group, Close the till…) |
 | **Enter** after a sale | Start the next sale |
+| **P** after a sale, or in any Print the receipt? prompt | Print it (Esc skips a prompt) |
 | **Esc** | Leave the field you're in |
 
 The keyboard button on the top bar lists them all. After 20 seconds with no key or tap the cursor
@@ -75,6 +79,14 @@ reload and no right-click outside text boxes.
   hand and prints on the receipt; an admin marks it cleared or bounced later (see
   [Money → Cheques](/guides/money/#cheques)).
 - When change is short in the drawer, the till warns you. It doesn't stop the sale.
+- **Cash rounding** (Settings → Till & cash → **Round cash bills to** Off / Even or 5 / Rs 5 / Rs 10):
+  a bill paid all in cash is paid rounded. **Even or 5** goes to the nearest rupee ending 0, 2, 4, 5,
+  6 or 8, so the change is easy to give: 78.89 → 78, 79.20 → 80, 175.63 → 176 (cash 200 gives 24.00
+  change), 175.40 → 175. When two are equally near, it goes down. Rs 5 and Rs 10 go to the nearest step.
+  The pay panel shows **Rounding +0.37 · Cash 176.00** and the receipt prints the Rounding line. A
+  card, cheque or on-account part means no rounding. Profit and tax keep the exact total. A cash
+  refund is rounded the same way: 99.63 back is 100, a rounded 75.40 sale comes back as 75; the
+  refund slip shows the Rounding line.
 
 ### Holds
 
@@ -131,6 +143,12 @@ goes back to Sell.
 
 Find the sale by receipt number, customer, phone or product. Pick what's coming back and why; the refund is what was paid for it.
 
+- **Find a bill by what's on it.** Type a product's name (a typo is fine) and pick it from the suggestions under the
+  box: it becomes a chip, and only bills with that product are listed. Pick more to narrow it down: only bills with
+  **every** chipped product show. × takes one off. The Receipts tab, and the admin's **Sales** and **Receipts** pages,
+  find bills the same way (the Sales page's totals count the same bills).
+- **Type how many come back**, or use − and +. It never goes past what was sold (less anything already back).
+
 - **What was paid, to the cent.** A bill discount is shared over the lines, so returning every line one by one gives
   back exactly what the customer paid, never a cent more.
 - **A combo comes back whole**: every item in it, in whole sets (2 of 3 sets is fine; one item of a combo on its own
@@ -144,6 +162,26 @@ Find the sale by receipt number, customer, phone or product. Pick what's coming 
   return.
 
 ![Returns](../../assets/shots/till/returns.jpg)
+
+### Change bill
+
+A customer comes back: "give me this too", "change this to that", "take that off". **Change bill** changes the bill
+itself, and only the difference is paid or given back.
+
+- Open it from the sale-done screen (**C**, right after Pay), **Recent sales** on the Sell page, the Returns or
+  Receipts tab, or a sale in the admin's Sales / Receipts.
+- Type how many of a line come off, and add products (search or scan). The bottom shows what comes off, what goes
+  on, and **To pay** (cash, card, online or on account) or **Give back** (from the drawer).
+- The customer gets **one bill**: it prints as the whole bill as it is now — what they kept at the price they paid,
+  plus what was added — numbered **S-00120/2** (then /3 …) and marked **REVISED**. A bill that came back in part
+  reprints the same way. The **original** stays: Receipts shows **Revised / Original**, and the old bill is tagged
+  **changed → S-00120/2**.
+- A cashier changes bills from today; a manager or the owner, any day.
+- Resuming a held sale while the cart has another asks **Hold this sale first?**, so nobody has to hold by hand.
+
+![Recent sales on the Sell page](../../assets/shots/till/recent-sales.jpg)
+
+![Changing a bill: one item off, one added](../../assets/shots/till/change-bill.jpg)
 
 ### Credit
 
