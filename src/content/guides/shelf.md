@@ -27,7 +27,7 @@ own name in Activity.
 
 - **Admins and managers** can always use it.
 - **Cashiers and sales people** only when you switch on **Can use Karots Shelf** for them on
-  **Setup → Users**.
+  **Shop → Users**.
 
 Shelf can do everything above for anyone who has it: it doesn't look at their other rights. A
 cashier with Shelf **sees and changes cost prices, can delete products and adjusts stock**, even

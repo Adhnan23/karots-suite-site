@@ -40,7 +40,7 @@ see from home what the kitchen cost against what the food sold, with no counting
 
 ![An add-on set on the Menu](../../assets/shots/plugins/food-addons.jpg)
 
-**The Food page** (**Apps → Food**): for a week or a month, what was **spent** on the kitchen, the
+**The Food page** (**Sales & customers → Food**): for a week or a month, what was **spent** on the kitchen, the
 **food sales**, the **food cost %** and the **profit**, with the trend by period. Finance shows the same money as
 "Kitchen costs".
 

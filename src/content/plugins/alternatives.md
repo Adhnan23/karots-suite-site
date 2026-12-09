@@ -30,6 +30,6 @@ Group products that can stand in for each other, such as two brands of the same 
 - Leave **Tier** blank for a group without tiers.
 - Only an admin can import; a manager can export.
 
-**Let an AI do the grouping.** Export your products (Setup → Data → Spreadsheets → Products, with your extra fields such as Brand or Size), give the file to any AI and ask: "group the products that can replace each other — same item, same size — into a sheet with the columns Group, Tier, Product, Barcode". Import its answer here and check the preview.
+**Let an AI do the grouping.** Export your products (Shop → Data → Spreadsheets → Products, with your extra fields such as Brand or Size), give the file to any AI and ask: "group the products that can replace each other — same item, same size — into a sheet with the columns Group, Tier, Product, Barcode". Import its answer here and check the preview.
 
-The admin page is under **Apps → Alternatives**.
+The admin page is under **Products → Alternatives**.

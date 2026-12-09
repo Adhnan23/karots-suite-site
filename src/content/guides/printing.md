@@ -13,8 +13,8 @@ browser.
 
 ![Printing](../../assets/shots/admin/printing.jpg)
 
-**Setup → Printing** holds everything about printing, with the receipt as it prints beside it. The shop's name,
-address, phone and currency head every receipt; they stay on **Setup → Settings → Shop**.
+**Shop → Printing** holds everything about printing, with the receipt as it prints beside it. The shop's name,
+address, phone and currency head every receipt; they stay on **Shop → Settings → Shop**.
 
 - **Receipt:** the footer, the **thank-you line** under it (empty = each style's own "Thank you"; a pharmacy
   might write "Get well soon!"), paper width (80 or 58 mm), and a logo address. **Logo** uploads one that prints offline.
@@ -71,17 +71,20 @@ more paper. On 58 mm paper, a line too long for one row puts its amount on the n
 
 ![Barcode labels](../../assets/shots/printing/labels.jpg)
 
-**Setup → Barcode labels** (and the till's Labels tab) prints labels for a product, or a custom
+**Products → Barcode labels** (and the till's Labels tab) prints labels for a product, or a custom
 label with any barcode and text.
 
 - Pick the first and second text: name, price, a product field, the **shop name**, the **packed date** (the day
   it prints) or the **expiry date** (for a product that tracks expiry; when the stock holds batches with different
   dates, you pick which batch's date, the one that sells first by default).
+- Need more on the label? **+ Add a text** under them adds up to three more (for example the expiry and packed
+  dates on sugar you pack yourself, under the name, with the price below the barcode). They print one line each,
+  small, between the first text and the barcode; Settings → Printing → **More texts size** makes them bigger.
 - Set the copies. By default this is the stock you have on hand.
 - Pick a sticker size: 50 × 30, 50 × 25, 40 × 30, 38 × 25, 100 × 50 or your own.
 - **Sheet ↗** prints the same labels on an A4 sheet instead.
 
-Intake can print labels as it saves new stock (their expiry is the batch just received).
+Intake can print labels as it saves new stock (their expiry is the batch just received), with the same more texts.
 
 ### Weight labels
 

@@ -24,4 +24,4 @@ label, warranty comebacks and the profit on each job.
 - The **report** shows each collected job's own bill lines, so two jobs picked up on one bill (or a part sold loose
   beside them) never count each other's.
 
-The admin page is under **Apps → Repairs**.
+The admin page is under **Sales & customers → Repairs**.

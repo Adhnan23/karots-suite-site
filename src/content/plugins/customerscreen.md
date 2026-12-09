@@ -15,7 +15,7 @@ pictures and videos when nobody is buying.
 - **Offers:** the shop's [Combos](/plugins/combos/) deals and [Clearance](/plugins/clearance/) markdowns (whichever of them the
   shop has) take turns with the pictures — old price struck through, new price, what it saves — and run in the
   moving line on Clock & ticker. While selling, a cart holding part of a combo is told what to add and what it
-  saves. Each kind can be switched off on **Apps → Customer screen → Offers**.
+  saves. Each kind can be switched off on **Shop → Customer screen → Offers**.
 - **Selling:** every item with its price, what the customer saves (a Combos deal, a discount), the item just
   added marked, and the total — the till's own figures. At Pay, the money the cashier types shows as it's typed:
   **Given** and **Your change** (or **Still to pay**), so the customer can check it before the sale is done.
@@ -37,12 +37,12 @@ pictures**, so no two shops look alike.
 
 1. **A second monitor on the till PC:** in Setup (on that PC) tick **Customer screen on the second monitor**. It
    opens full-screen on the second monitor whenever the PC starts. It needs Chrome or Edge. Any other screen (or
-   to open one by hand): the **Screen address** on the till's Customer screen and on Apps → Customer screen —
+   to open one by hand): the **Screen address** on the till's Customer screen and on Shop → Customer screen —
    **Open** gives it its own window to drag onto the customer's monitor.
 2. The screen shows a **6-digit code**. On the till, tap **Customer screen** (beside Held and Deposit) and type
    it. The screen now follows that till — even after the PC restarts. Each till PC has its own screen; with
    several cashiers, each screen shows only its own till's sale and who is serving there.
-3. **Apps → Customer screen** (admin or manager): the lines (screen saver and After
+3. **Shop → Customer screen** (admin or manager): the lines (screen saver and After
    Pay, big and small), the moving adverts, every colour, the slideshow (pictures show for their own seconds,
    videos play to their end), and which screens are linked (Unlink one to link it again).
 

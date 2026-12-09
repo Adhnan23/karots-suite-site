@@ -73,8 +73,8 @@ when a customer asks.
   and any of the two not sent yet is cancelled; whoever already got one gets **Debt move undone**.
 - **Plugins' texts**: a plugin compiled in adds its own kinds to Setup — Repairs sends
   **Repair received**, **Repair ready to collect** and **Couldn't repair** ([Repairs](/plugins/repairs/));
-  Pharmacy sends **Refill due** and Customer requests **Request came in** on their own, On / Off
-  ([Pharmacy](/plugins/pharmacy/), [Customer requests](/plugins/requests/)).
+  Pharmacy sends **Refill due**, Customer requests **Request came in** and Rentals **Rental due back** on their own,
+  On / Off ([Pharmacy](/plugins/pharmacy/), [Customer requests](/plugins/requests/), [Rentals](/plugins/rentals/)).
 - **Deals this week**: once a week, on the morning of the shop's **deals day** (Friday at first; SMS → Setup →
   When and how), everyone who said **yes to updates** gets one text listing the deals that started since the last
   one — from Combos and Clearance: "This week at Kamal Stores: Rice + Dhal Rs 1,950.00 (save Rs 200.00, until

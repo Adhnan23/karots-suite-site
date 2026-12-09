@@ -1,11 +1,11 @@
 ---
 title: "Stock"
-summary: "Everything about what's on the shelf lives under Inventory: products, stock levels, batches, stock-take, intake and conversions. Admins and managers can use it on a phone too."
-description: "Everything about what's on the shelf lives under Inventory: products, stock levels, batches, stock-take, intake and conversions."
+summary: "What you sell lives under Products (products, categories, units, services, conversions, labels) and what's on the shelf under Stock (stock levels, batches, stock-take, intake). Admins and managers can use it on a phone too."
+description: "What you sell lives under Products (products, categories, units, services, conversions, labels) and what's on the shelf under Stock (stock levels, batches,…"
 ---
 
-Everything about what's on the shelf lives under **Inventory**: products, stock levels, batches,
-stock-take, intake and conversions. Admins and managers can use it on a phone too.
+What you sell lives under **Products** (products, categories, units, services, conversions, labels) and what's on
+the shelf under **Stock** (stock levels, batches, stock-take, intake). Admins and managers can use it on a phone too.
 
 ## Products
 
@@ -206,4 +206,4 @@ from recent sales, how often the supplier comes, last year's same weeks and a fe
 It ignores one-off big bills. The Reorder page and the till's Low stock tab show the reason
 behind each level. Set a number yourself to turn Auto off for that product.
 
-See [Purchasing → Reorder](/guides/purchasing/#reorder) for turning low stock into orders.
+See [Buying → Reorder](/guides/purchasing/#reorder) for turning low stock into orders.

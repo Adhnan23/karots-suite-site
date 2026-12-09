@@ -93,7 +93,7 @@ When a supplier takes a batch back, or you want to give it to them, and you'll s
 
 1. **From this supplier**, on the supplier's page, lists their expired batches and those close to
    expiry. Press **Told them** to keep the date you told them. It's only a record.
-2. Press **Give back**, here or on **Inventory → Batches**, and type what you counted on the shelf.
+2. Press **Give back**, here or on **Stock → Batches**, and type what you counted on the shelf.
    All of it goes back.
 3. It then waits on that supplier as "given back". Press **Settle** when they replace it or pay for
    it, in full or part. Until then it counts as a loss in reports, like any write-off.
@@ -123,7 +123,7 @@ A batch with no supplier can't be given back or recalled until its product has a
 
 ## When a supplier recalls a batch
 
-Press **Recall** on the batch, on **Inventory → Batches** or on the supplier's panel, and choose:
+Press **Recall** on the batch, on **Stock → Batches** or on the supplier's panel, and choose:
 
 - **Keep selling** if it isn't really bad. Nothing changes at the counter.
 - **Stop selling** if it is. The till and the phone warn the cashier when it's next to sell or picked,

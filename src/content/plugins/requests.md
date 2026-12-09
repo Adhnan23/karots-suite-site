@@ -16,4 +16,4 @@ Remember what customers ask for that the shop doesn't carry.
   customer goes as that customer. It's automatic (**On / Off** in SMS Setup, outside quiet hours). The ask shows
   **SMS sent**; it stays on the call list until you press **Called**.
 
-The admin page is under **Apps → Customer requests**.
+The admin page is under **Sales & customers → Customer requests**.

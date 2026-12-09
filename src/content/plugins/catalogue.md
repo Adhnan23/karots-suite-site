@@ -28,7 +28,7 @@ kept on the shop's main PC and checked for changes every night.
   you type the product in. Cashier PCs and [Karots Shelf](/guides/shelf/) search the main PC's copy; a phone off the shop
   network types by hand.
   Nothing ever stops a form or a sale.
-- **Apps → Catalogue** shows the copy's version, how many products it holds, the last check and **Check now**. A
+- **Products → Catalogue** shows the copy's version, how many products it holds, the last check and **Check now**. A
   failed check (no internet, a broken download) says why and leaves the copy as it was.
 
-The admin page is under **Apps → Catalogue**.
+The admin page is under **Products → Catalogue**.

@@ -26,4 +26,4 @@ Extra product fields for the things your shop cares about: brand, generic name, 
   ![Supplier by field](../../assets/shots/plugins/productplus-suppliers.jpg)
 - With [AI Assistant](/plugins/aicatalog/), **Fill in details** fills the fields you tick, per category, reusing values you already use. A product that moved category comes back on that list for its new fields.
 
-The admin page is under **Apps → Product Plus**.
+The admin page is under **Products → Product Plus**.

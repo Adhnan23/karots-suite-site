@@ -45,6 +45,23 @@ technician to change it.
 | Gruvbox | ![](../../assets/shots/appearance/palette-gruvbox-light.jpg) | ![](../../assets/shots/appearance/palette-gruvbox-dark.jpg) |
 | Synthwave '84 | ![](../../assets/shots/appearance/palette-synthwave-light.jpg) | ![](../../assets/shots/appearance/palette-synthwave-dark.jpg) |
 
+## Menu
+
+How the admin pages' menu shows on a computer or tablet, for the whole shop. Pick one and the page changes at once;
+**Save** keeps it. Phones always keep their tab bar.
+
+| Style | What it is |
+|---|---|
+| **Dock** | Floating at the bottom, always there (the default) |
+| **Dock that hides** | Out of the way until the mouse reaches the bottom edge (or the small handle is clicked) |
+| **Full bar** | Across the bottom, a name under each icon |
+| **Sidebar** | Every area and its pages down the left; the area you're in is open |
+| **Icon rail** | A slim strip of icons down the left that opens into the sidebar while the mouse is on it |
+| **Top bar** | The areas in a row under the header; each opens a menu of its pages |
+
+The **All pages** button at the top (or the `/` key) shows every page at once — by area or A–Z — with the pages you opened recently.
+Every style has Home, the person's own shortcuts (the **Pin** button at the top of any page) and **Open the till**.
+
 ## Sell page layout
 
 ![Sell page layout](../../assets/shots/appearance/sell-layout.jpg)
@@ -76,7 +93,7 @@ payment and give the cart the full height.
 - **Pictures:** where a product's picture shows on its card — **On top** (a photo menu: good for food,
   clothes, shoes), **Beside the name** (a small one, every card size keeps its height; the default) or **Off**.
   A product with no picture, or whose file is gone, shows its card as before.
-- **Text size:** Smaller, Normal or Larger moves all the Sell page's text together, plugin panels too.
+- **Text size:** Smaller, Normal, Larger or Extra large (for a small laptop screen) moves all the Sell page's text together, plugin panels too.
 - **Try here** opens the Sell page with the unsaved layout and a banner back to Appearance, where
   the draft is waiting. It is the real Sell page: a sale made there counts. With no till open it is
   look only.
