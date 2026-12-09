@@ -41,7 +41,15 @@ and adding products on their phone at the same time.
 
 ## Getting it and signing in
 
-The Karots team installs Karots Shelf on your staff's phones. The first time, it asks for the
+**Admin → Users** has a **Get Karots Shelf** card: scan its QR code with the phone's camera to download the newest
+version (it needs the internet), or use its Android, Windows and Linux download links. The card always shows the
+newest version and its number. A cashier ticked for Karots Shelf finds the same under the till's **Karots Shelf**
+tab, so they can get it themselves. Android asks once to allow installing apps from this source.
+
+Karots Shelf keeps itself up to date: when a newer version is out it shows **New version … — Update**; tap it and
+Android asks you to **Install**. Nothing is lost, and you can tap ✕ to do it later. On a PC it offers the download.
+
+The first time, it asks for the
 shop's address and then the person's **phone number and PIN**, the same ones they use at the till.
 The phone must be on the shop's Wi-Fi for that first sign-in.
 

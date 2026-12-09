@@ -124,6 +124,30 @@ at the same moment: both sales stand, and the second one corrects the count. The
 do a quick count of that product when you can. Write-offs and other removals are different: two at once can't both
 take the last units.
 
+## Places: shop floor, storeroom, van
+
+![Locations](../../assets/shots/stock/locations.jpg)
+
+A shop that keeps stock in more than one place adds them under **Stock → Locations**: a second selling place, a
+storeroom or godown, a van or lorry. With one place nothing changes and no picker shows. With two or more:
+
+- **Each lot is in a place.** A product's sheet shows how much is where; **Stock value** splits by place, and
+  **Movements** filters by place. The total on hand is always the sum of the places plus what's on the way.
+- **The place pill** at the top of Products, Stock, Batches, Stock-take and Intake says which place you are counting,
+  writing off or receiving into (the lists show that place's stock). One place is marked **New stock arrives here**; a delivery's **Goes into** on
+  Receive can pick another.
+- **Move stock** (on Locations, a place's **Move stock from here**, or **Move these** on Reorder's *Move before you buy*: low on the shelf, more elsewhere):
+  from, to, the products and how many, oldest expiry first. **Arrived now** moves it at once; tap **Not all
+  arrived?** to say how much came and whether the rest was **broken or lost** (written off) or **never sent** (stays
+  where it was). **On the way** takes it out of the source until someone taps **Receive** at the other end. A
+  transport cost is booked as an ordinary Transport expense from the money place you pick. Anything lost shows in
+  the **Lost in transit** report.
+- **The till sells from its place.** With two or more selling places, **Open till** asks which (the PC remembers),
+  and the till's pill shows it. When the till's place is short but the storeroom has it, **Sell anyway** offers
+  **Brought from Godown**: the shortfall is moved first, then sold. Cashiers can also bring stock in or take it out
+  under **More → Move stock** (arrived now, into or out of the till's own place).
+- Karots Shelf and Onboard show a **Working in** chip on the shop's page: counts and put-aways go to the place picked.
+
 ## Freezing stock while a shop starts
 
 A shop that is starting out can't close for a stock take: what's **out for sale** sells all day, so
@@ -197,7 +221,8 @@ product with no supplier can be given one as you restock it.
 Type what's really on the shelf. Blank rows stay as they are. Print a **count sheet** by category
 or supplier to count on paper, or **import** a count from a spreadsheet. The differences are
 saved as adjustments. Type the counts in **before selling again**: a count replaces stock as it is
-when it's saved, so anything sold between counting and saving would be counted twice.
+when it's saved, so anything sold between counting and saving would be counted twice. With more than one place,
+the count, the sheet you download and the sheet you import are all the place picked at the top.
 
 ## Smart reorder levels
 
